@@ -6,7 +6,7 @@ import { Hero } from "@/components/Hero";
 import { ServicePreviewCard } from "@/components/sections/ServicePreviewCard";
 import { ContactSection } from "@/components/sections/ContactSection";
 import { services } from "@/data/services";
-import { Mail, MapPin, Phone } from "lucide-react";
+import { Mail, MapPin } from "lucide-react";
 import samsungLogo from "@/assets/logo-samsung.png";
 import continentalLogo from "@/assets/logo-continental.png";
 import renovaLogo from "@/assets/logo-renova.png";
@@ -204,19 +204,12 @@ const Index = () => {
               <div>© {new Date().getFullYear()} UFABC Jr. Todos os direitos reservados.</div>
             </div>
 
-            <div className="grid gap-4 sm:grid-cols-3 md:grid-cols-1 lg:grid-cols-3">
+            <div className="grid gap-4 sm:grid-cols-2 md:grid-cols-1 lg:grid-cols-2">
               <div className="flex items-start gap-3">
                 <Mail className="w-4 h-4 mt-1 text-lime shrink-0" strokeWidth={2} />
                 <div>
                   <div className="text-paper/40">E-mail</div>
                   <div className="font-medium text-paper">comercial@ufabcjr.com.br</div>
-                </div>
-              </div>
-              <div className="flex items-start gap-3">
-                <Phone className="w-4 h-4 mt-1 text-lime shrink-0" strokeWidth={2} />
-                <div>
-                  <div className="text-paper/40">Telefone / WhatsApp</div>
-                  <div className="font-medium text-paper">(11) 95412-4779</div>
                 </div>
               </div>
               <div className="flex items-start gap-3">

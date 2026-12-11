@@ -1,7 +1,7 @@
 import { useRef } from "react";
 import { Helmet } from "react-helmet-async";
 import { motion } from "framer-motion";
-import { Mail, MapPin, Phone, CheckCircle2 } from "lucide-react";
+import { Mail, MapPin, CheckCircle2 } from "lucide-react";
 import { Navbar } from "@/components/Navbar";
 import { ServiceHero } from "@/components/sections/ServiceHero";
 import { ProblemSection } from "@/components/sections/ProblemSection";
@@ -125,19 +125,12 @@ const PesquisaMercado = () => {
               <div>© {new Date().getFullYear()} UFABC Jr. Todos os direitos reservados.</div>
             </div>
 
-            <div className="grid gap-4 sm:grid-cols-3 md:grid-cols-1 lg:grid-cols-3">
+            <div className="grid gap-4 sm:grid-cols-2 md:grid-cols-1 lg:grid-cols-2">
               <div className="flex items-start gap-3">
                 <Mail className="w-4 h-4 mt-1 text-lime shrink-0" strokeWidth={2} />
                 <div>
                   <div className="text-paper/40">E-mail</div>
                   <div className="font-medium text-paper">comercial@ufabcjr.com.br</div>
-                </div>
-              </div>
-              <div className="flex items-start gap-3">
-                <Phone className="w-4 h-4 mt-1 text-lime shrink-0" strokeWidth={2} />
-                <div>
-                  <div className="text-paper/40">Telefone / WhatsApp</div>
-                  <div className="font-medium text-paper">(11) 95412-4779</div>
                 </div>
               </div>
               <div className="flex items-start gap-3">
